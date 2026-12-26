@@ -57,9 +57,13 @@ Data is stored in a private, self-hosted database managed by the operator. Crede
 
 ## 6. Data Requests & Opt-Out
 
-You can request to view, correct, or delete your conversational context and history, or ask to be excluded from conversational AI replies and memory.
+You can manage your privacy directly in Discord using the `/privacy` command:
+- `/privacy view` — View this policy and your current opt-out status.
+- `/privacy optout` — Pause AI replies, conversational memory, and post-join presence checks for your account.
+- `/privacy optin` — Re-enable AI replies and conversational memory.
+- `/privacy delete` — Immediately delete your stored conversational context and history.
 
-Email **senkosan2609@gmail.com** or contact **senkoneko** / a server admin with your Discord User ID. Valid requests are handled within 30 days. Essential moderation and anti-raid records may be kept where needed for server safety.
+You can also email **senkosan2609@gmail.com** or contact **senkoneko** / a server admin with your Discord User ID. Valid requests are handled within 30 days. Essential moderation and anti-raid records may be kept where needed for server safety.
 
 ## 7. Age Requirement
 
